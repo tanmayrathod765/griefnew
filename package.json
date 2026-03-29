@@ -1,4 +1,13 @@
 {
+  "name": "griefbridge-root",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix griefbridge install && npm --prefix griefbridge run build",
+    "start": "npm --prefix griefbridge/server run start"
+  },
+  "engines": {
+    "node": "20.x"
+  },
   "devDependencies": {
     "autoprefixer": "^10.4.17",
     "postcss": "^8.4.35",
